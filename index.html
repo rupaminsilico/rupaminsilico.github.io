@@ -1,1 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta http-equiv="refresh" content="5;url=https://rupamdas.in/">
+    
+    <title>Rupam Das | Routing...</title>
+    <link rel="icon" type="image/png" href="https://rupamdas.in/letter-r.png">
+    <link rel="apple-touch-icon" href="letter-r.png">
+    <meta name="description" content="Origin terminal routing to the main domain of Rupam Das.">
 
+    
+    <style>
+        body {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .container {
+            border: 1px solid #30363d;
+            padding: 40px;
+            border-radius: 8px;
+            background-color: #161b22;
+            box-shadow: 0 0 20px rgba(88, 166, 255, 0.1);
+            max-width: 600px;
+            width: 100%;
+            text-align: left;
+        }
+        h1 {
+            color: #58a6ff;
+            letter-spacing: 2px;
+            font-size: 1.5rem;
+            margin-top: 0;
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 15px;
+        }
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin: 12px 0;
+        }
+        .highlight {
+            color: #3fb950;
+            font-weight: bold;
+        }
+        .countdown-text {
+            color: #8b949e;
+            font-size: 0.95rem;
+            margin-top: 20px;
+        }
+        .btn {
+            display: block;
+            margin-top: 35px;
+            padding: 12px 20px;
+            background-color: #58a6ff;
+            color: #0d1117;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            text-align: center;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .btn:hover {
+            background-color: #79c0ff;
+            box-shadow: 0 0 15px rgba(88, 166, 255, 0.4);
+        }
+        .cursor {
+            display: inline-block;
+            width: 10px;
+            height: 18px;
+            background-color: #58a6ff;
+            vertical-align: middle;
+            animation: blink 1s step-end infinite;
+            margin-left: 5px;
+        }
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>[ Rupam Das :: The Origin ]</h1>
+        <p>> System Status: <span class="highlight">Online & Routing</span></p>
+        <p>> Identity: Microbiology Student & Systems Architect</p>
+        <p>> Coordinates: Dum Dum Motijheel College (WBSU)</p>
+        <p>> Architecture: Main Hub Deployment</p>
+        <p>> Current Action: Redirecting to rupamdas.in<span class="cursor"></span></p>
+        
+        <p id="countdown" class="countdown-text">> Executing auto-redirect in 5s...</p>
+        
+        <a href="https://rupamdas.in/" class="btn">Initialize Main Hub</a>
+    </div>
+
+    <script>
+        let timeLeft = 5;
+        const countdownElement = document.getElementById('countdown');
+        
+        // Update the countdown text every second
+        const timer = setInterval(() => {
+            timeLeft--;
+            countdownElement.innerHTML = `> Executing auto-redirect in ${timeLeft}s...`;
+            
+            // Stop the interval when it hits 0
+            if (timeLeft <= 0) {
+                clearInterval(timer);
+                countdownElement.innerHTML = `> Establishing connection...`;
+            }
+        }, 1000);
+
+        // Force the redirect after 5000 milliseconds (5 seconds)
+        setTimeout(() => {
+            window.location.href = "https://rupamdas.in/";
+        }, 5000);
+    </script>
+</body>
+</html>
